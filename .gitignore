@@ -1,5 +1,6 @@
 venv/ 
 __pycache__/ 
 *.pyc 
-hack_env 
-.gradio/ 
+hack_env/
+.gradio/
+*.pth
